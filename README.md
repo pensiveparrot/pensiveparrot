@@ -42,8 +42,6 @@
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pensiveparrot&theme=tokyonight" alt="Profile details" />
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=pensiveparrot&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=pensiveparrot&layout=compact&langs_count=8&exclude_repo=cache,RevJavaUpSkillng,YSU_Capstone-Project&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=pensiveparrot&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 

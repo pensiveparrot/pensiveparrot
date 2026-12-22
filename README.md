@@ -1,8 +1,3 @@
-<div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=pensiveparrot&label=Profile+views&color=0e75b6&style=flat)
-
-</div>
 
 ## 🛠️ Languages & Tools
 
